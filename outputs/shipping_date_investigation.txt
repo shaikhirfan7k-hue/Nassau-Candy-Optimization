@@ -1,0 +1,10 @@
+NASSAU CANDY SHIPPING DATE INVESTIGATION
+=============================================
+Total records: 10194
+Minimum lead time: 904 days
+Median lead time: 1274.0 days
+Maximum lead time: 1642 days
+
+Finding: Shipping dates require source validation.
+Original dataset was not modified.
+Actual shipping lead-time modeling remains unverified.

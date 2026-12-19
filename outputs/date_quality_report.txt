@@ -1,0 +1,24 @@
+NASSAU CANDY - DATE QUALITY REVIEW
+===============================
+Records: 10,194
+Unparseable Order Date: 0
+Unparseable Ship Date: 0
+Records flagged for review (negative, missing or over 30 days): 10,194
+Order Date years: [2024, 2025]
+Ship Date years: [2026, 2027, 2028, 2029, 2030]
+Lead time minimum / median / maximum (days): 904 / 1274 / 1642
+
+LEAD TIME BY YEAR EMBEDDED IN ORDER ID:
+ Order ID Year  Order_Lines  Min_Days  Median_Days  Max_Days
+          2021         2051       904        908.0       915
+          2022         2130      1269       1273.0      1277
+          2023         2634      1269       1273.0      1276
+          2024         3379      1634       1639.0      1642
+
+INTERPRETATION:
+The dates exhibit very large and structured year-level offsets.
+The original timestamps and target lead times must be validated with the dataset owner
+before training a model to predict real-world shipping days.
+The 30-day flag is a review threshold, NOT a verified company SLA.
+Do not subtract assumed offsets or replace the source dates without validation.
+Meanwhile, a separate geography-based factory comparison can be developed.

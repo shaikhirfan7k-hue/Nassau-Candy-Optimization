@@ -1,0 +1,266 @@
+Product Name,Region,Current Factory,Alternative Factory,Order_Lines,Avg_Current_Distance_km,Avg_Scenario_Distance_km,Avg_Potential_Distance_Change_km,Potential_Distance_Reduction_pct,Assignment Status
+Everlasting Gobstopper,Gulf,Secret Factory,Lot's O' Nuts,1,1341.03,2603.56,-1262.53,-94.15,Hypothetical - feasibility unverified
+Everlasting Gobstopper,Interior,Secret Factory,Lot's O' Nuts,1,1371.03,1611.78,-240.74,-17.56,Hypothetical - feasibility unverified
+Everlasting Gobstopper,Pacific,Secret Factory,Lot's O' Nuts,1,1245.34,884.49,360.85,28.98,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Atlantic,Sugar Shack,Lot's O' Nuts,2,1915.42,3391.64,-1476.22,-77.07,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Gulf,Sugar Shack,Lot's O' Nuts,1,2340.03,2864.24,-524.21,-22.4,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Interior,Sugar Shack,Lot's O' Nuts,2,1050.07,2479.09,-1429.02,-136.09,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Pacific,Sugar Shack,Lot's O' Nuts,1,2097.94,88.55,2009.4,95.78,Hypothetical - feasibility unverified
+Fun Dip,Atlantic,Sugar Shack,Lot's O' Nuts,1,1933.85,3445.38,-1511.53,-78.16,Hypothetical - feasibility unverified
+Fun Dip,Gulf,Sugar Shack,Lot's O' Nuts,1,1717.31,2459.74,-742.44,-43.23,Hypothetical - feasibility unverified
+Fun Dip,Interior,Sugar Shack,Lot's O' Nuts,1,962.92,2337.19,-1374.27,-142.72,Hypothetical - feasibility unverified
+Hair Toffee,Atlantic,The Other Factory,Lot's O' Nuts,1,1534.52,3447.55,-1913.04,-124.67,Hypothetical - feasibility unverified
+Hair Toffee,Gulf,The Other Factory,Lot's O' Nuts,1,858.33,2878.78,-2020.45,-235.39,Hypothetical - feasibility unverified
+Hair Toffee,Pacific,The Other Factory,Lot's O' Nuts,2,2306.02,353.96,1952.06,84.65,Hypothetical - feasibility unverified
+Kazookles,Atlantic,The Other Factory,Lot's O' Nuts,37,1491.79,3393.02,-1901.23,-127.45,Hypothetical - feasibility unverified
+Kazookles,Gulf,The Other Factory,Lot's O' Nuts,18,733.98,2645.12,-1911.14,-260.38,Hypothetical - feasibility unverified
+Kazookles,Interior,The Other Factory,Lot's O' Nuts,11,817.42,1510.04,-692.62,-84.73,Hypothetical - feasibility unverified
+Kazookles,Pacific,The Other Factory,Lot's O' Nuts,30,2666.53,1017.64,1648.89,61.84,Hypothetical - feasibility unverified
+Laffy Taffy,Atlantic,Sugar Shack,Lot's O' Nuts,6,1808.61,3304.72,-1496.11,-82.72,Hypothetical - feasibility unverified
+Laffy Taffy,Gulf,Sugar Shack,Lot's O' Nuts,2,2587.61,2999.2,-411.59,-15.91,Hypothetical - feasibility unverified
+Laffy Taffy,Interior,Sugar Shack,Lot's O' Nuts,1,1046.62,2665.32,-1618.69,-154.66,Hypothetical - feasibility unverified
+Laffy Taffy,Pacific,Sugar Shack,Lot's O' Nuts,1,1938.02,1868.7,69.33,3.58,Hypothetical - feasibility unverified
+Lickable Wallpaper,Atlantic,Secret Factory,Lot's O' Nuts,35,1231.77,3289.85,-2058.08,-167.08,Hypothetical - feasibility unverified
+Lickable Wallpaper,Gulf,Secret Factory,Lot's O' Nuts,10,962.65,2371.08,-1408.43,-146.31,Hypothetical - feasibility unverified
+Lickable Wallpaper,Interior,Secret Factory,Lot's O' Nuts,15,570.85,2147.6,-1576.74,-276.21,Hypothetical - feasibility unverified
+Lickable Wallpaper,Pacific,Secret Factory,Lot's O' Nuts,34,2401.27,1040.14,1361.13,56.68,Hypothetical - feasibility unverified
+Nerds,Atlantic,Sugar Shack,Lot's O' Nuts,4,1924.45,3421.43,-1496.98,-77.79,Hypothetical - feasibility unverified
+SweeTARTS,Atlantic,Sugar Shack,Lot's O' Nuts,5,1736.19,3258.94,-1522.75,-87.71,Hypothetical - feasibility unverified
+SweeTARTS,Interior,Sugar Shack,Lot's O' Nuts,4,1625.29,1744.7,-119.41,-7.35,Hypothetical - feasibility unverified
+SweeTARTS,Pacific,Sugar Shack,Lot's O' Nuts,1,2410.03,1106.37,1303.66,54.09,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Atlantic,Lot's O' Nuts,Lot's O' Nuts,548,3303.49,3303.49,0.0,0.0,Current historical assignment
+Wonka Bar - Fudge Mallows,Gulf,Lot's O' Nuts,Lot's O' Nuts,291,2699.95,2699.95,0.0,0.0,Current historical assignment
+Wonka Bar - Fudge Mallows,Interior,Lot's O' Nuts,Lot's O' Nuts,410,1923.04,1923.04,0.0,0.0,Current historical assignment
+Wonka Bar - Fudge Mallows,Pacific,Lot's O' Nuts,Lot's O' Nuts,569,971.86,971.86,0.0,0.0,Current historical assignment
+Wonka Bar - Milk Chocolate,Atlantic,Wicked Choccy's,Lot's O' Nuts,639,1159.01,3330.52,-2171.51,-187.36,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Gulf,Wicked Choccy's,Lot's O' Nuts,333,615.11,2711.64,-2096.53,-340.84,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Interior,Wicked Choccy's,Lot's O' Nuts,499,1395.99,1943.6,-547.61,-39.23,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Pacific,Wicked Choccy's,Lot's O' Nuts,666,3450.75,954.01,2496.73,72.35,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Lot's O' Nuts,Lot's O' Nuts,490,3310.66,3310.66,0.0,0.0,Current historical assignment
+Wonka Bar - Nutty Crunch Surprise,Gulf,Lot's O' Nuts,Lot's O' Nuts,296,2670.91,2670.91,0.0,0.0,Current historical assignment
+Wonka Bar - Nutty Crunch Surprise,Interior,Lot's O' Nuts,Lot's O' Nuts,452,1938.83,1938.83,0.0,0.0,Current historical assignment
+Wonka Bar - Nutty Crunch Surprise,Pacific,Lot's O' Nuts,Lot's O' Nuts,572,975.79,975.79,0.0,0.0,Current historical assignment
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Wicked Choccy's,Lot's O' Nuts,558,1112.17,3283.76,-2171.59,-195.26,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Gulf,Wicked Choccy's,Lot's O' Nuts,330,588.79,2728.93,-2140.14,-363.48,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Interior,Wicked Choccy's,Lot's O' Nuts,451,1408.23,1911.47,-503.25,-35.74,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Pacific,Wicked Choccy's,Lot's O' Nuts,676,3474.35,959.44,2514.91,72.38,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Lot's O' Nuts,Lot's O' Nuts,623,3327.51,3327.51,0.0,0.0,Current historical assignment
+Wonka Bar -Scrumdiddlyumptious,Gulf,Lot's O' Nuts,Lot's O' Nuts,310,2704.42,2704.42,0.0,0.0,Current historical assignment
+Wonka Bar -Scrumdiddlyumptious,Interior,Lot's O' Nuts,Lot's O' Nuts,459,1874.73,1874.73,0.0,0.0,Current historical assignment
+Wonka Bar -Scrumdiddlyumptious,Pacific,Lot's O' Nuts,Lot's O' Nuts,672,967.05,967.05,0.0,0.0,Current historical assignment
+Wonka Gum,Atlantic,Secret Factory,Lot's O' Nuts,37,1234.52,3275.85,-2041.33,-165.35,Hypothetical - feasibility unverified
+Wonka Gum,Gulf,Secret Factory,Lot's O' Nuts,26,1235.94,2711.41,-1475.47,-119.38,Hypothetical - feasibility unverified
+Wonka Gum,Interior,Secret Factory,Lot's O' Nuts,29,769.33,2013.19,-1243.86,-161.68,Hypothetical - feasibility unverified
+Wonka Gum,Pacific,Secret Factory,Lot's O' Nuts,28,2312.31,927.68,1384.64,59.88,Hypothetical - feasibility unverified
+Everlasting Gobstopper,Gulf,Secret Factory,Wicked Choccy's,1,1341.03,354.17,986.86,73.59,Hypothetical - feasibility unverified
+Everlasting Gobstopper,Interior,Secret Factory,Wicked Choccy's,1,1371.03,1371.06,-0.03,-0.0,Hypothetical - feasibility unverified
+Everlasting Gobstopper,Pacific,Secret Factory,Wicked Choccy's,1,1245.34,2237.08,-991.74,-79.64,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Atlantic,Sugar Shack,Wicked Choccy's,2,1915.42,1086.69,828.73,43.27,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Gulf,Sugar Shack,Wicked Choccy's,1,2340.03,205.34,2134.7,91.23,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Interior,Sugar Shack,Wicked Choccy's,2,1050.07,1198.25,-148.19,-14.11,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Pacific,Sugar Shack,Wicked Choccy's,1,2097.94,2904.12,-806.18,-38.43,Hypothetical - feasibility unverified
+Fun Dip,Atlantic,Sugar Shack,Wicked Choccy's,1,1933.85,1152.55,781.31,40.4,Hypothetical - feasibility unverified
+Fun Dip,Gulf,Sugar Shack,Wicked Choccy's,1,1717.31,498.81,1218.5,70.95,Hypothetical - feasibility unverified
+Fun Dip,Interior,Sugar Shack,Wicked Choccy's,1,962.92,1234.99,-272.07,-28.25,Hypothetical - feasibility unverified
+Hair Toffee,Atlantic,The Other Factory,Wicked Choccy's,1,1534.52,1157.86,376.65,24.55,Hypothetical - feasibility unverified
+Hair Toffee,Gulf,The Other Factory,Wicked Choccy's,1,858.33,331.06,527.28,61.43,Hypothetical - feasibility unverified
+Hair Toffee,Pacific,The Other Factory,Wicked Choccy's,2,2306.02,3168.93,-862.91,-37.42,Hypothetical - feasibility unverified
+Kazookles,Atlantic,The Other Factory,Wicked Choccy's,37,1491.79,1157.25,334.55,22.43,Hypothetical - feasibility unverified
+Kazookles,Gulf,The Other Factory,Wicked Choccy's,18,733.98,647.84,86.13,11.73,Hypothetical - feasibility unverified
+Kazookles,Interior,The Other Factory,Wicked Choccy's,11,817.42,1483.74,-666.32,-81.51,Hypothetical - feasibility unverified
+Kazookles,Pacific,The Other Factory,Wicked Choccy's,30,2666.53,3540.96,-874.44,-32.79,Hypothetical - feasibility unverified
+Laffy Taffy,Atlantic,Sugar Shack,Wicked Choccy's,6,1808.61,1135.62,672.99,37.21,Hypothetical - feasibility unverified
+Laffy Taffy,Gulf,Sugar Shack,Wicked Choccy's,2,2587.61,450.06,2137.55,82.61,Hypothetical - feasibility unverified
+Laffy Taffy,Interior,Sugar Shack,Wicked Choccy's,1,1046.62,1315.24,-268.62,-25.67,Hypothetical - feasibility unverified
+Laffy Taffy,Pacific,Sugar Shack,Wicked Choccy's,1,1938.02,3861.93,-1923.9,-99.27,Hypothetical - feasibility unverified
+Lickable Wallpaper,Atlantic,Secret Factory,Wicked Choccy's,35,1231.77,1152.96,78.8,6.4,Hypothetical - feasibility unverified
+Lickable Wallpaper,Gulf,Secret Factory,Wicked Choccy's,10,962.65,640.72,321.94,33.44,Hypothetical - feasibility unverified
+Lickable Wallpaper,Interior,Secret Factory,Wicked Choccy's,15,570.85,1318.38,-747.52,-130.95,Hypothetical - feasibility unverified
+Lickable Wallpaper,Pacific,Secret Factory,Wicked Choccy's,34,2401.27,3445.75,-1044.48,-43.5,Hypothetical - feasibility unverified
+Nerds,Atlantic,Sugar Shack,Wicked Choccy's,4,1924.45,1124.8,799.64,41.55,Hypothetical - feasibility unverified
+SweeTARTS,Atlantic,Sugar Shack,Wicked Choccy's,5,1736.19,1159.93,576.26,33.19,Hypothetical - feasibility unverified
+SweeTARTS,Interior,Sugar Shack,Wicked Choccy's,4,1625.29,1379.39,245.91,15.13,Hypothetical - feasibility unverified
+SweeTARTS,Pacific,Sugar Shack,Wicked Choccy's,1,2410.03,3789.66,-1379.63,-57.25,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Atlantic,Lot's O' Nuts,Wicked Choccy's,548,3303.49,1130.25,2173.25,65.79,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Gulf,Lot's O' Nuts,Wicked Choccy's,291,2699.95,604.29,2095.66,77.62,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Interior,Lot's O' Nuts,Wicked Choccy's,410,1923.04,1384.68,538.36,28.0,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Pacific,Lot's O' Nuts,Wicked Choccy's,569,971.86,3480.61,-2508.75,-258.14,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Atlantic,Wicked Choccy's,Wicked Choccy's,639,1159.01,1159.01,0.0,0.0,Current historical assignment
+Wonka Bar - Milk Chocolate,Gulf,Wicked Choccy's,Wicked Choccy's,333,615.11,615.11,0.0,0.0,Current historical assignment
+Wonka Bar - Milk Chocolate,Interior,Wicked Choccy's,Wicked Choccy's,499,1395.99,1395.99,0.0,0.0,Current historical assignment
+Wonka Bar - Milk Chocolate,Pacific,Wicked Choccy's,Wicked Choccy's,666,3450.75,3450.75,0.0,0.0,Current historical assignment
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Lot's O' Nuts,Wicked Choccy's,490,3310.66,1127.25,2183.41,65.95,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Gulf,Lot's O' Nuts,Wicked Choccy's,296,2670.91,586.88,2084.03,78.03,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Interior,Lot's O' Nuts,Wicked Choccy's,452,1938.83,1378.98,559.85,28.88,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Pacific,Lot's O' Nuts,Wicked Choccy's,572,975.79,3495.32,-2519.53,-258.2,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Wicked Choccy's,Wicked Choccy's,558,1112.17,1112.17,0.0,0.0,Current historical assignment
+Wonka Bar - Triple Dazzle Caramel,Gulf,Wicked Choccy's,Wicked Choccy's,330,588.79,588.79,0.0,0.0,Current historical assignment
+Wonka Bar - Triple Dazzle Caramel,Interior,Wicked Choccy's,Wicked Choccy's,451,1408.23,1408.23,0.0,0.0,Current historical assignment
+Wonka Bar - Triple Dazzle Caramel,Pacific,Wicked Choccy's,Wicked Choccy's,676,3474.35,3474.35,0.0,0.0,Current historical assignment
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Lot's O' Nuts,Wicked Choccy's,623,3327.51,1142.26,2185.25,65.67,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Gulf,Lot's O' Nuts,Wicked Choccy's,310,2704.42,581.92,2122.51,78.48,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Interior,Lot's O' Nuts,Wicked Choccy's,459,1874.73,1393.4,481.33,25.67,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Pacific,Lot's O' Nuts,Wicked Choccy's,672,967.05,3445.06,-2478.01,-256.24,Hypothetical - feasibility unverified
+Wonka Gum,Atlantic,Secret Factory,Wicked Choccy's,37,1234.52,1079.12,155.4,12.59,Hypothetical - feasibility unverified
+Wonka Gum,Gulf,Secret Factory,Wicked Choccy's,26,1235.94,615.17,620.76,50.23,Hypothetical - feasibility unverified
+Wonka Gum,Interior,Secret Factory,Wicked Choccy's,29,769.33,1354.35,-585.02,-76.04,Hypothetical - feasibility unverified
+Wonka Gum,Pacific,Secret Factory,Wicked Choccy's,28,2312.31,3312.39,-1000.08,-43.25,Hypothetical - feasibility unverified
+Everlasting Gobstopper,Gulf,Secret Factory,Sugar Shack,1,1341.03,2204.35,-863.32,-64.38,Hypothetical - feasibility unverified
+Everlasting Gobstopper,Interior,Secret Factory,Sugar Shack,1,1371.03,2049.73,-678.7,-49.5,Hypothetical - feasibility unverified
+Everlasting Gobstopper,Pacific,Secret Factory,Sugar Shack,1,1245.34,1286.26,-40.92,-3.29,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Atlantic,Sugar Shack,Sugar Shack,2,1915.42,1915.42,0.0,0.0,Current historical assignment
+Fizzy Lifting Drinks,Gulf,Sugar Shack,Sugar Shack,1,2340.03,2340.03,0.0,0.0,Current historical assignment
+Fizzy Lifting Drinks,Interior,Sugar Shack,Sugar Shack,2,1050.07,1050.07,0.0,0.0,Current historical assignment
+Fizzy Lifting Drinks,Pacific,Sugar Shack,Sugar Shack,1,2097.94,2097.94,0.0,0.0,Current historical assignment
+Fun Dip,Atlantic,Sugar Shack,Sugar Shack,1,1933.85,1933.85,0.0,0.0,Current historical assignment
+Fun Dip,Gulf,Sugar Shack,Sugar Shack,1,1717.31,1717.31,0.0,0.0,Current historical assignment
+Fun Dip,Interior,Sugar Shack,Sugar Shack,1,962.92,962.92,0.0,0.0,Current historical assignment
+Hair Toffee,Atlantic,The Other Factory,Sugar Shack,1,1534.52,1932.75,-398.23,-25.95,Hypothetical - feasibility unverified
+Hair Toffee,Gulf,The Other Factory,Sugar Shack,1,858.33,1945.9,-1087.57,-126.71,Hypothetical - feasibility unverified
+Hair Toffee,Pacific,The Other Factory,Sugar Shack,2,2306.02,2245.57,60.45,2.62,Hypothetical - feasibility unverified
+Kazookles,Atlantic,The Other Factory,Sugar Shack,37,1491.79,1886.57,-394.77,-26.46,Hypothetical - feasibility unverified
+Kazookles,Gulf,The Other Factory,Sugar Shack,18,733.98,1879.26,-1145.29,-156.04,Hypothetical - feasibility unverified
+Kazookles,Interior,The Other Factory,Sugar Shack,11,817.42,1830.95,-1013.52,-123.99,Hypothetical - feasibility unverified
+Kazookles,Pacific,The Other Factory,Sugar Shack,30,2666.53,2216.79,449.74,16.87,Hypothetical - feasibility unverified
+Laffy Taffy,Atlantic,Sugar Shack,Sugar Shack,6,1808.61,1808.61,0.0,0.0,Current historical assignment
+Laffy Taffy,Gulf,Sugar Shack,Sugar Shack,2,2587.61,2587.61,0.0,0.0,Current historical assignment
+Laffy Taffy,Interior,Sugar Shack,Sugar Shack,1,1046.62,1046.62,0.0,0.0,Current historical assignment
+Laffy Taffy,Pacific,Sugar Shack,Sugar Shack,1,1938.02,1938.02,-0.0,-0.0,Current historical assignment
+Lickable Wallpaper,Atlantic,Secret Factory,Sugar Shack,35,1231.77,1785.95,-554.18,-44.99,Hypothetical - feasibility unverified
+Lickable Wallpaper,Gulf,Secret Factory,Sugar Shack,10,962.65,1786.46,-823.8,-85.58,Hypothetical - feasibility unverified
+Lickable Wallpaper,Interior,Secret Factory,Sugar Shack,15,570.85,1222.04,-651.19,-114.07,Hypothetical - feasibility unverified
+Lickable Wallpaper,Pacific,Secret Factory,Sugar Shack,34,2401.27,2086.52,314.75,13.11,Hypothetical - feasibility unverified
+Nerds,Atlantic,Sugar Shack,Sugar Shack,4,1924.45,1924.45,0.0,0.0,Current historical assignment
+SweeTARTS,Atlantic,Sugar Shack,Sugar Shack,5,1736.19,1736.19,0.0,0.0,Current historical assignment
+SweeTARTS,Interior,Sugar Shack,Sugar Shack,4,1625.29,1625.29,0.0,0.0,Current historical assignment
+SweeTARTS,Pacific,Sugar Shack,Sugar Shack,1,2410.03,2410.03,0.0,0.0,Current historical assignment
+Wonka Bar - Fudge Mallows,Atlantic,Lot's O' Nuts,Sugar Shack,548,3303.49,1812.12,1491.37,45.15,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Gulf,Lot's O' Nuts,Sugar Shack,291,2699.95,1988.11,711.84,26.36,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Interior,Lot's O' Nuts,Sugar Shack,410,1923.04,1417.29,505.75,26.3,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Pacific,Lot's O' Nuts,Sugar Shack,569,971.86,2188.9,-1217.04,-125.23,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Atlantic,Wicked Choccy's,Sugar Shack,639,1159.01,1825.35,-666.35,-57.49,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Gulf,Wicked Choccy's,Sugar Shack,333,615.11,1993.76,-1378.65,-224.13,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Interior,Wicked Choccy's,Sugar Shack,499,1395.99,1376.08,19.91,1.43,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Pacific,Wicked Choccy's,Sugar Shack,666,3450.75,2173.12,1277.62,37.02,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Lot's O' Nuts,Sugar Shack,490,3310.66,1824.16,1486.5,44.9,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Gulf,Lot's O' Nuts,Sugar Shack,296,2670.91,1986.81,684.1,25.61,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Interior,Lot's O' Nuts,Sugar Shack,452,1938.83,1354.08,584.75,30.16,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Pacific,Lot's O' Nuts,Sugar Shack,572,975.79,2200.42,-1224.62,-125.5,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Wicked Choccy's,Sugar Shack,558,1112.17,1806.91,-694.74,-62.47,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Gulf,Wicked Choccy's,Sugar Shack,330,588.79,1999.13,-1410.35,-239.53,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Interior,Wicked Choccy's,Sugar Shack,451,1408.23,1345.68,62.55,4.44,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Pacific,Wicked Choccy's,Sugar Shack,676,3474.35,2185.87,1288.48,37.09,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Lot's O' Nuts,Sugar Shack,623,3327.51,1836.85,1490.65,44.8,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Gulf,Lot's O' Nuts,Sugar Shack,310,2704.42,1983.76,720.67,26.65,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Interior,Lot's O' Nuts,Sugar Shack,459,1874.73,1450.86,423.86,22.61,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Pacific,Lot's O' Nuts,Sugar Shack,672,967.05,2158.19,-1191.14,-123.17,Hypothetical - feasibility unverified
+Wonka Gum,Atlantic,Secret Factory,Sugar Shack,37,1234.52,1824.01,-589.49,-47.75,Hypothetical - feasibility unverified
+Wonka Gum,Gulf,Secret Factory,Sugar Shack,26,1235.94,2041.78,-805.85,-65.2,Hypothetical - feasibility unverified
+Wonka Gum,Interior,Secret Factory,Sugar Shack,29,769.33,1388.53,-619.2,-80.49,Hypothetical - feasibility unverified
+Wonka Gum,Pacific,Secret Factory,Sugar Shack,28,2312.31,2085.39,226.92,9.81,Hypothetical - feasibility unverified
+Everlasting Gobstopper,Gulf,Secret Factory,Secret Factory,1,1341.03,1341.03,0.0,0.0,Current historical assignment
+Everlasting Gobstopper,Interior,Secret Factory,Secret Factory,1,1371.03,1371.03,-0.0,-0.0,Current historical assignment
+Everlasting Gobstopper,Pacific,Secret Factory,Secret Factory,1,1245.34,1245.34,-0.0,-0.0,Current historical assignment
+Fizzy Lifting Drinks,Atlantic,Sugar Shack,Secret Factory,2,1915.42,1345.15,570.27,29.77,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Gulf,Sugar Shack,Secret Factory,1,2340.03,1480.35,859.68,36.74,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Interior,Sugar Shack,Secret Factory,2,1050.07,384.15,665.92,63.42,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Pacific,Sugar Shack,Secret Factory,1,2097.94,2094.43,3.51,0.17,Hypothetical - feasibility unverified
+Fun Dip,Atlantic,Sugar Shack,Secret Factory,1,1933.85,1388.33,545.52,28.21,Hypothetical - feasibility unverified
+Fun Dip,Gulf,Sugar Shack,Secret Factory,1,1717.31,856.24,861.07,50.14,Hypothetical - feasibility unverified
+Fun Dip,Interior,Sugar Shack,Secret Factory,1,962.92,240.97,721.94,74.97,Hypothetical - feasibility unverified
+Hair Toffee,Atlantic,The Other Factory,Secret Factory,1,1534.52,1389.5,145.02,9.45,Hypothetical - feasibility unverified
+Hair Toffee,Gulf,The Other Factory,Secret Factory,1,858.33,1129.22,-270.89,-31.56,Hypothetical - feasibility unverified
+Hair Toffee,Pacific,The Other Factory,Secret Factory,2,2306.02,2316.69,-10.67,-0.46,Hypothetical - feasibility unverified
+Kazookles,Atlantic,The Other Factory,Secret Factory,37,1491.79,1337.17,154.62,10.36,Hypothetical - feasibility unverified
+Kazookles,Gulf,The Other Factory,Secret Factory,18,733.98,1072.41,-338.43,-46.11,Hypothetical - feasibility unverified
+Kazookles,Interior,The Other Factory,Secret Factory,11,817.42,1215.05,-397.63,-48.64,Hypothetical - feasibility unverified
+Kazookles,Pacific,The Other Factory,Secret Factory,30,2666.53,2511.92,154.6,5.8,Hypothetical - feasibility unverified
+Laffy Taffy,Atlantic,Sugar Shack,Secret Factory,6,1808.61,1244.82,563.79,31.17,Hypothetical - feasibility unverified
+Laffy Taffy,Gulf,Sugar Shack,Secret Factory,2,2587.61,1726.28,861.33,33.29,Hypothetical - feasibility unverified
+Laffy Taffy,Interior,Sugar Shack,Secret Factory,1,1046.62,570.37,476.26,45.5,Hypothetical - feasibility unverified
+Laffy Taffy,Pacific,Sugar Shack,Secret Factory,1,1938.02,2587.57,-649.55,-33.52,Hypothetical - feasibility unverified
+Lickable Wallpaper,Atlantic,Secret Factory,Secret Factory,35,1231.77,1231.77,0.0,0.0,Current historical assignment
+Lickable Wallpaper,Gulf,Secret Factory,Secret Factory,10,962.65,962.65,0.0,0.0,Current historical assignment
+Lickable Wallpaper,Interior,Secret Factory,Secret Factory,15,570.85,570.85,0.0,0.0,Current historical assignment
+Lickable Wallpaper,Pacific,Secret Factory,Secret Factory,34,2401.27,2401.27,0.0,0.0,Current historical assignment
+Nerds,Atlantic,Sugar Shack,Secret Factory,4,1924.45,1368.66,555.78,28.88,Hypothetical - feasibility unverified
+SweeTARTS,Atlantic,Sugar Shack,Secret Factory,5,1736.19,1192.29,543.9,31.33,Hypothetical - feasibility unverified
+SweeTARTS,Interior,Sugar Shack,Secret Factory,4,1625.29,1010.02,615.28,37.86,Hypothetical - feasibility unverified
+SweeTARTS,Pacific,Sugar Shack,Secret Factory,1,2410.03,2743.83,-333.8,-13.85,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Atlantic,Lot's O' Nuts,Secret Factory,548,3303.49,1249.5,2053.99,62.18,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Gulf,Lot's O' Nuts,Secret Factory,291,2699.95,1172.04,1527.92,56.59,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Interior,Lot's O' Nuts,Secret Factory,410,1923.04,817.62,1105.42,57.48,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Pacific,Lot's O' Nuts,Secret Factory,569,971.86,2467.28,-1495.42,-153.87,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Atlantic,Wicked Choccy's,Secret Factory,639,1159.01,1275.23,-116.23,-10.03,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Gulf,Wicked Choccy's,Secret Factory,333,615.11,1183.27,-568.16,-92.37,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Interior,Wicked Choccy's,Secret Factory,499,1395.99,796.28,599.71,42.96,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Pacific,Wicked Choccy's,Secret Factory,666,3450.75,2442.3,1008.45,29.22,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Lot's O' Nuts,Secret Factory,490,3310.66,1258.92,2051.74,61.97,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Gulf,Lot's O' Nuts,Secret Factory,296,2670.91,1167.01,1503.9,56.31,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Interior,Lot's O' Nuts,Secret Factory,452,1938.83,752.94,1185.89,61.17,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Pacific,Lot's O' Nuts,Secret Factory,572,975.79,2480.62,-1504.83,-154.22,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Wicked Choccy's,Secret Factory,558,1112.17,1233.78,-121.61,-10.93,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Gulf,Wicked Choccy's,Secret Factory,330,588.79,1183.17,-594.38,-100.95,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Interior,Wicked Choccy's,Secret Factory,451,1408.23,765.14,643.09,45.67,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Pacific,Wicked Choccy's,Secret Factory,676,3474.35,2462.58,1011.77,29.12,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Lot's O' Nuts,Secret Factory,623,3327.51,1275.48,2052.03,61.67,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Gulf,Lot's O' Nuts,Secret Factory,310,2704.42,1163.98,1540.44,56.96,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Interior,Lot's O' Nuts,Secret Factory,459,1874.73,842.84,1031.89,55.04,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Pacific,Lot's O' Nuts,Secret Factory,672,967.05,2431.81,-1464.76,-151.47,Hypothetical - feasibility unverified
+Wonka Gum,Atlantic,Secret Factory,Secret Factory,37,1234.52,1234.52,0.0,0.0,Current historical assignment
+Wonka Gum,Gulf,Secret Factory,Secret Factory,26,1235.94,1235.94,0.0,0.0,Current historical assignment
+Wonka Gum,Interior,Secret Factory,Secret Factory,29,769.33,769.33,0.0,0.0,Current historical assignment
+Wonka Gum,Pacific,Secret Factory,Secret Factory,28,2312.31,2312.31,-0.0,-0.0,Current historical assignment
+Everlasting Gobstopper,Gulf,Secret Factory,The Other Factory,1,1341.03,737.38,603.65,45.01,Hypothetical - feasibility unverified
+Everlasting Gobstopper,Interior,Secret Factory,The Other Factory,1,1371.03,776.64,594.4,43.35,Hypothetical - feasibility unverified
+Everlasting Gobstopper,Pacific,Secret Factory,The Other Factory,1,1245.34,1348.02,-102.68,-8.25,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Atlantic,Sugar Shack,The Other Factory,2,1915.42,1467.6,447.82,23.38,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Gulf,Sugar Shack,The Other Factory,1,2340.03,951.01,1389.02,59.36,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Interior,Sugar Shack,The Other Factory,2,1050.07,851.14,198.93,18.94,Hypothetical - feasibility unverified
+Fizzy Lifting Drinks,Pacific,Sugar Shack,The Other Factory,1,2097.94,2046.83,51.12,2.44,Hypothetical - feasibility unverified
+Fun Dip,Atlantic,Sugar Shack,The Other Factory,1,1933.85,1530.99,402.86,20.83,Hypothetical - feasibility unverified
+Fun Dip,Gulf,Sugar Shack,The Other Factory,1,1717.31,439.2,1278.1,74.42,Hypothetical - feasibility unverified
+Fun Dip,Interior,Sugar Shack,The Other Factory,1,962.92,773.74,189.18,19.65,Hypothetical - feasibility unverified
+Hair Toffee,Atlantic,The Other Factory,The Other Factory,1,1534.52,1534.52,0.0,0.0,Current historical assignment
+Hair Toffee,Gulf,The Other Factory,The Other Factory,1,858.33,858.33,0.0,0.0,Current historical assignment
+Hair Toffee,Pacific,The Other Factory,The Other Factory,2,2306.02,2306.02,0.0,0.0,Current historical assignment
+Kazookles,Atlantic,The Other Factory,The Other Factory,37,1491.79,1491.79,0.0,0.0,Current historical assignment
+Kazookles,Gulf,The Other Factory,The Other Factory,18,733.98,733.98,0.0,0.0,Current historical assignment
+Kazookles,Interior,The Other Factory,The Other Factory,11,817.42,817.42,0.0,0.0,Current historical assignment
+Kazookles,Pacific,The Other Factory,The Other Factory,30,2666.53,2666.53,0.0,0.0,Current historical assignment
+Laffy Taffy,Atlantic,Sugar Shack,The Other Factory,6,1808.61,1418.57,390.04,21.57,Hypothetical - feasibility unverified
+Laffy Taffy,Gulf,Sugar Shack,The Other Factory,2,2587.61,1166.83,1420.78,54.91,Hypothetical - feasibility unverified
+Laffy Taffy,Interior,Sugar Shack,The Other Factory,1,1046.62,1066.03,-19.41,-1.85,Hypothetical - feasibility unverified
+Laffy Taffy,Pacific,Sugar Shack,The Other Factory,1,1938.02,3006.57,-1068.54,-55.14,Hypothetical - feasibility unverified
+Lickable Wallpaper,Atlantic,Secret Factory,The Other Factory,35,1231.77,1412.04,-180.27,-14.64,Hypothetical - feasibility unverified
+Lickable Wallpaper,Gulf,Secret Factory,The Other Factory,10,962.65,516.36,446.3,46.36,Hypothetical - feasibility unverified
+Lickable Wallpaper,Interior,Secret Factory,The Other Factory,15,570.85,825.05,-254.2,-44.53,Hypothetical - feasibility unverified
+Lickable Wallpaper,Pacific,Secret Factory,The Other Factory,34,2401.27,2579.83,-178.56,-7.44,Hypothetical - feasibility unverified
+Nerds,Atlantic,Sugar Shack,The Other Factory,4,1924.45,1503.32,421.13,21.88,Hypothetical - feasibility unverified
+SweeTARTS,Atlantic,Sugar Shack,The Other Factory,5,1736.19,1395.13,341.06,19.64,Hypothetical - feasibility unverified
+SweeTARTS,Interior,Sugar Shack,The Other Factory,4,1625.29,761.69,863.61,53.14,Hypothetical - feasibility unverified
+SweeTARTS,Pacific,Sugar Shack,The Other Factory,1,2410.03,2902.66,-492.63,-20.44,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Atlantic,Lot's O' Nuts,The Other Factory,548,3303.49,1412.89,1890.61,57.23,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Gulf,Lot's O' Nuts,The Other Factory,291,2699.95,803.88,1896.07,70.23,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Interior,Lot's O' Nuts,The Other Factory,410,1923.04,825.27,1097.78,57.09,Hypothetical - feasibility unverified
+Wonka Bar - Fudge Mallows,Pacific,Lot's O' Nuts,The Other Factory,569,971.86,2611.12,-1639.26,-168.67,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Atlantic,Wicked Choccy's,The Other Factory,639,1159.01,1444.73,-285.72,-24.65,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Gulf,Wicked Choccy's,The Other Factory,333,615.11,812.19,-197.08,-32.04,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Interior,Wicked Choccy's,The Other Factory,499,1395.99,835.19,560.8,40.17,Hypothetical - feasibility unverified
+Wonka Bar - Milk Chocolate,Pacific,Wicked Choccy's,The Other Factory,666,3450.75,2581.73,869.02,25.18,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Lot's O' Nuts,The Other Factory,490,3310.66,1416.33,1894.33,57.22,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Gulf,Lot's O' Nuts,The Other Factory,296,2670.91,769.83,1901.08,71.18,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Interior,Lot's O' Nuts,The Other Factory,452,1938.83,808.23,1130.6,58.31,Hypothetical - feasibility unverified
+Wonka Bar - Nutty Crunch Surprise,Pacific,Lot's O' Nuts,The Other Factory,572,975.79,2624.74,-1648.95,-168.99,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Wicked Choccy's,The Other Factory,558,1112.17,1389.71,-277.55,-24.96,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Gulf,Wicked Choccy's,The Other Factory,330,588.79,825.23,-236.44,-40.16,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Interior,Wicked Choccy's,The Other Factory,451,1408.23,825.65,582.58,41.37,Hypothetical - feasibility unverified
+Wonka Bar - Triple Dazzle Caramel,Pacific,Wicked Choccy's,The Other Factory,676,3474.35,2605.08,869.27,25.02,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Lot's O' Nuts,The Other Factory,623,3327.51,1434.06,1893.44,56.9,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Gulf,Lot's O' Nuts,The Other Factory,310,2704.42,792.45,1911.97,70.7,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Interior,Lot's O' Nuts,The Other Factory,459,1874.73,815.43,1059.3,56.5,Hypothetical - feasibility unverified
+Wonka Bar -Scrumdiddlyumptious,Pacific,Lot's O' Nuts,The Other Factory,672,967.05,2576.46,-1609.41,-166.42,Hypothetical - feasibility unverified
+Wonka Gum,Atlantic,Secret Factory,The Other Factory,37,1234.52,1368.74,-134.21,-10.87,Hypothetical - feasibility unverified
+Wonka Gum,Gulf,Secret Factory,The Other Factory,26,1235.94,839.17,396.77,32.1,Hypothetical - feasibility unverified
+Wonka Gum,Interior,Secret Factory,The Other Factory,29,769.33,848.68,-79.35,-10.31,Hypothetical - feasibility unverified
+Wonka Gum,Pacific,Secret Factory,The Other Factory,28,2312.31,2441.27,-128.95,-5.58,Hypothetical - feasibility unverified

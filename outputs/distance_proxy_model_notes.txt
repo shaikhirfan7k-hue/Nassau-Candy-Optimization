@@ -1,0 +1,7 @@
+This model predicts calculated straight-line geographical distance, not shipping lead time.
+Data source: shipping_distances.csv, with postal-code estimated coordinates.
+A group split prevents the same postal destination appearing in both training and test sets.
+This is a supplemental machine-learning demonstration; it does NOT satisfy validated
+lead-time prediction, actual freight-cost, production feasibility, or profit optimization.
+Training on the original 904–1642-day date differences would produce misleading lead-time results.
+No model accuracy for actual lead time is claimed.
